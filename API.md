@@ -1,0 +1,31 @@
+# API
+## For Android
+
+### Login
+send POST request to `/login` with parameters:
+* `email`
+* `password`
+The body of the request can be anything (has to be verified, but Laravel is supposed to be able to handle any of them)
+Make sure that this an ajax request, meaning, the header of the request needs a `X-Requested-With` with a value of `XMLHttpRequest`
+
+
+##### Response
+[ See issue [#2](../issues/#2) ], return a HTTP Status code 200 if successful, other status code if fails
+
+
+
+
+### Samplings
+send a GET request to `/samplings/show/{productId}` with parameters:
+* None: all the samplings for the product of the current day will be returned
+* `start`: period from the start date to now
+* `end`: coupled with `start`, you specify a period
+* `date`: samplings for the specified date
+* `limit`: limit the number of returned samples
+* `generic_sensor_id`: get the samples for a specific "generic" sensor.
+
+**NOTE**: the limit of return is 1000! Even if your give a bigger `limit` parameter. (If you have anything to say about this restriction, use hipchat or create an issue)
+
+
+#### Response
+[ See issue [#3](../issues/#3) ]
