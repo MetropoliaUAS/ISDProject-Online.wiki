@@ -1,7 +1,6 @@
-# API
-## For Android
+# For Android
 
-### Login
+## Login
 send POST request to `/login` with parameters:
 * `email`
 * `password`
@@ -15,7 +14,7 @@ Make sure that this an ajax request, meaning, the header of the request needs a 
 
 
 
-### Samplings
+## Samplings
 send a GET request to `/samplings/show/{productId}` with parameters:
 * None: all the samplings for the product of the current day will be returned
 * `start`: period from the start date to now
