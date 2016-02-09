@@ -9,7 +9,7 @@ Make sure that this an ajax request, meaning, the header of the request needs a 
 
 
 ##### Response
-Returns a HTTP Status code 200 if successful, 401 if bad credentials
+Returns a HTTP Status code 200 if successful, 401 if bad credentials and 429 if too many attempts have been made.
 
 
 
