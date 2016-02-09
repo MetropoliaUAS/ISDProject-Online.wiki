@@ -9,7 +9,14 @@ Make sure that this an ajax request, meaning, the header of the request needs a 
 
 
 ##### Response
-[ See issue [#2](../issues/#2) ], return a HTTP Status code 200 if successful, other status code if fails
+Returns a HTTP Status code 200 if successful, 401 if bad credentials
+
+
+
+
+## Logout
+GET request to `logout`
+_Don't pay attention to the response, beside if you get a `500 Internal Server Error` then you should be worried, else not_
 
 
 
