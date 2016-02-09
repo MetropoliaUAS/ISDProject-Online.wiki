@@ -4,12 +4,13 @@
 send POST request to `/login` with parameters:
 * `email`
 * `password`
-The body of the request can be anything (has to be verified, but Laravel is supposed to be able to handle any of them)
-Make sure that this an ajax request, meaning, the header of the request needs a `X-Requested-With` with a value of `XMLHttpRequest`
+
+**Make sure that this an ajax request**, meaning, the header of the request needs a `X-Requested-With` with a value of `XMLHttpRequest`.
+The body of the request can be anything (has to be verified, but Laravel is supposed to be able to handle any of them).
 
 
 ##### Response
-Returns a HTTP Status code 200 if successful, 401 if bad credentials and 429 if too many attempts have been made.
+Returns a HTTP Status code 200 if successful, `401` if bad credentials and `429` if too many attempts have been made.
 
 
 
