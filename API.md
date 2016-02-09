@@ -35,4 +35,26 @@ send a GET request to `/samplings/show/{productId}` with parameters:
 
 
 #### Response
+Example of a successful request (after commit 2812849):
+
+    [
+        {
+            "id": 1011,
+            "sensor_id": 14,
+            "generic_sensor_id": 2,
+            "sampled": 26.79,
+            "created_at": "2016-01-17 23:50:45"
+        },
+        {
+            "id": 5331,
+            "sensor_id": 16,
+            "generic_sensor_id": 4,
+            "sampled": 21.81,
+            "created_at": "2016-01-17 23:50:45"
+        }
+    ]
+
+If the product is not found, it will return a `404 Not Found`.
+(Need to write description for validation exception.)
+
 [ See issue [#3](../issues/#3) ]
