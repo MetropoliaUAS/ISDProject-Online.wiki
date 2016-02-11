@@ -99,7 +99,7 @@ send a GET request to `/api/samplings/show/{productId}` with parameters:
 
 
 #### Response
-Example of a successful request (after commit 2812849):
+Example of a successful request, status code `200`:
 
     [
         {
@@ -118,5 +118,5 @@ Example of a successful request (after commit 2812849):
         }
     ]
 
-If the product is not found, it will return a `404 Not Found`.
+If the product is not found or not associated with the logged in user, it will return a `404 Not Found`.
 (Need to write description for validation exception.)
