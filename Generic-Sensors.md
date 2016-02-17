@@ -1,3 +1,5 @@
+List that Jan made some time ago have been validated by Thomas and Rudi. Some additional information for the table will arrive soon, but for Raspberry and Android team it is enough.
+
     [
         {
             "id": 1,
