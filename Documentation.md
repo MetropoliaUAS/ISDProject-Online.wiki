@@ -6,13 +6,13 @@ The group work can be separated into the following topics: Backend, API and Fron
 
 ## Backend
 ### Models
-Introducing models, include a picture of all models
-Short explanation about 1 or 2 models (User ->Location->Product)
+* Introducing models, include a picture of all models
+* Short explanation about 1 or 2 models (User ->Location->Product)
 ### Routes and Controller
-Principle behind routes and controllers, where to find in laravel, mention auth and post/get
-Restful controller for models (one controller handles most of the work for one model)
-Overview of all Controller and one controller in detail: productController
-(request validation)
+* Principle behind routes and controllers, where to find in laravel, mention auth and post/get
+* Restful controller for models (one controller handles most of the work for one model)
+* Overview of all Controller and one controller in detail: productController
+* (request validation)
 
 ## API
 Routes
